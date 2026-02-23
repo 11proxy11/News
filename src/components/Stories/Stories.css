@@ -1,0 +1,50 @@
+
+.stor{
+    margin-left: 12%;
+    border-top: 1px solid black;
+    
+}
+
+.time h4{
+  background-color: rgb(0, 0, 0);
+  color: white;
+  display: inline-block;
+  border-radius: 100px ;
+  padding: 5px;
+}
+
+.stor h4{
+    font-size: 1rem;
+    font-weight: 900;
+}
+
+.stor img{
+    width: 400px;
+    height: auto;
+    cursor: pointer;
+}
+
+.stor h3{
+    color: black;
+    font-family:Arial, Helvetica, sans-serif;
+    max-width: 410px;
+    cursor: pointer;
+}
+
+.text_stor{
+    margin-left: 40%;
+    margin-top: -30%;
+    margin-bottom: 20%;
+    border: 1px solid rgba(152, 152, 152, 0.297);
+}
+
+.text_stor p{
+    cursor: pointer;
+    border-top: 1px solid rgba(152, 152, 152, 0.297);
+    font-size: 22px;
+    padding: 10px;
+}
+
+.text_stor p:hover{
+    color: rgb(57, 57, 57);
+}

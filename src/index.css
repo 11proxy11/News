@@ -1,0 +1,9 @@
+body{
+    margin-top: 200px;
+}
+
+.notFound{
+    display: flex;
+    justify-content: center;
+    text-align: center;
+}
